@@ -1,0 +1,66 @@
+account_id: minecraft_reddit_storytime_01
+account_type: minecraft_reddit_storytime
+display_name: "Block Stories 01"
+
+platforms:
+  youtube_shorts: true
+  tiktok: true
+  instagram_reels: true
+
+format: gameplay_reddit_storytime
+
+posting:
+  posts_per_day: 2
+  preferred_times:
+    - "12:00"
+    - "19:00"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  min_duration_seconds: 0
+  max_duration_seconds: 180
+  outro_seconds: 3
+
+media:
+  footage_folder: assets/footage/minecraft
+  music_folder: assets/music/full_songs
+  captions: true
+  whisper_model: tiny.en
+  voiceover: true
+
+reddit:
+  enabled: true
+  subreddits:
+    - AskReddit
+    - confessions
+    - TrueOffMyChest
+    - LetsNotMeet
+    - NoSleep
+    - pettyrevenge
+    - MaliciousCompliance
+  sort: hot
+  limit_per_subreddit: 10
+  min_words: 180
+  max_words: 650
+  allow_nsfw: false
+
+music:
+  pick_mode: random_from_folder
+  start_time: "00:00"
+  loop: true
+  volume: 0.3
+
+audio:
+  voice_volume: 1.0
+
+style:
+  top_title: true
+  caption_style: bold_center
+  font: DejaVuSans-Bold.ttf
+  outro_message: "Thank you for watching! Follow for more!"
+
+rules:
+  scrape_reposts_as_is: false
+  require_manual_approval: true

@@ -1,0 +1,3 @@
+id,subreddit,title,story,url,status
+manual_001,AskReddit,Test story title,This is where the full Reddit story text would go. For now this can be a manually pasted story so we can test the video renderer before Reddit API access is approved.,https://www.reddit.com/,rendered
+manual_002,TrueOffMyChest,Another test story,"This is another sample story. The script will eventually pick one row with status set to new, turn it into voiceover, add captions, mix your music from 0 seconds, and render the final gameplay video.",https://www.reddit.com/,rendered

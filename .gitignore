@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.env
+
+# Generated media
+output/
+logs/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.srt
+*.ass
+
+# Local databases/caches
+data/*.db
+data/*.sqlite
+.cache/
+.DS_Store
